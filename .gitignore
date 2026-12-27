@@ -1,0 +1,15 @@
+# 依赖与构建产物
+node_modules/
+dist/
+
+# 本地数据与用户上传（绝不提交）
+api/
+uploads/
+
+# 系统与日志
+.DS_Store
+*.log
+
+# 环境变量（示例文件 .env.example 仍会被跟踪）
+.env
+.env.local
